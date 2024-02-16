@@ -1,1 +1,0 @@
-![https://images.app.goo.gl/bsibNnsV4uTVh85BA](https://images.app.goo.gl/bsibNnsV4uTVh85BA)
